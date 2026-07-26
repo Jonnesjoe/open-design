@@ -1,0 +1,19 @@
+{
+  "candidateId": "b31f490f-0610-4fdd-bcc7-27e394820177",
+  "projectId": "brand-product-bd8946",
+  "runId": "d22039cf-06b6-4485-a1aa-6bdbe45251c3",
+  "conversationId": "81931b12-4df8-4c7a-881e-8610edbba2ae",
+  "provenance": {
+    "summary": "Detected from SKILL.md after a successful run.",
+    "detectedAt": 1785084582781
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 9146,
+      "copied": true
+    }
+  ]
+}

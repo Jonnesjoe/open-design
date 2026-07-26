@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "jonas-macht-s-wieder-design-system-skill-ms21ys0w",
+  "title": "Jonas macht's wieder — Design System Skill",
+  "version": "0.1.0",
+  "description": "--- name: jonas-machts-wieder description: Design-System für \"Jonas macht's wieder\" — Handwerksbetrieb für Reparatur und Instandsetzung in Bergisch Gladbach mit warmer, erdiger Handwerkerästhetik user-invocable: true ---",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
