@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "creative-director-plan-freiraum-website.html-mssdqjfh",
+  "title": "Creative-Director-Plan – freiraum-website.html",
+  "version": "0.1.0",
+  "description": "**Intent:** Vollständiger Creative-Director-Durchlauf über die bestehende FreiRaum-Website. Ziel ist kein Redesign, sondern ein gezielter Feinschliff: den letzten „fleckigen\" Eindruck beseitigen, die Materialsprache (Pap",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
