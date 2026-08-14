@@ -1,0 +1,19 @@
+{
+  "candidateId": "7231204e-6774-4f1e-a010-106a12ca9326",
+  "projectId": "freiraum-e153",
+  "runId": "ec03e35e-17f8-472a-bccc-b31e10d35a38",
+  "conversationId": "419012f5-623d-4ed6-a820-3043aa92a90d",
+  "provenance": {
+    "summary": "Detected from creative-director-plan.md after a successful run.",
+    "detectedAt": 1786666639380
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "creative-director-plan.md",
+      "label": "creative-director-plan.md",
+      "size": 11899,
+      "copied": true
+    }
+  ]
+}
